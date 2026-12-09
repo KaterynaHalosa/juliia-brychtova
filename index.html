@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Juliia Brychtova — English Teacher</title>
+    <meta
+      name="description"
+      content="Online English lessons from A0 to B2 with Juliia Brychtova. 4 years of teaching experience, lessons built around your goals, level and pace."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Manrope: Cyrillic letters for headings in the Ukrainian version -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;800&subset=cyrillic&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1/dist/lenis.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+      <a href="#home" class="logo">JP</a>
+
+      <button
+        class="burger"
+        aria-label="Open menu"
+        data-i18n-aria="menu.open"
+        aria-expanded="false"
+      >
+        <span></span><span></span>
+      </button>
+
+      <nav class="nav">
+        <a href="#home" data-i18n="nav.home">Home</a>
+        <a href="#offer" data-i18n="nav.offer">Offer</a>
+        <a href="#about" data-i18n="nav.about">About Me</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <button
+        class="lang-switch"
+        type="button"
+        aria-label="Change language"
+        data-i18n-aria="lang.switch"
+      >
+        <img
+          class="flag"
+          src="images/flag-uk.svg"
+          alt="English"
+          width="30"
+          height="30"
+        />
+      </button>
+    </header>
+
+    <main>
+      <!-- ===== HERO ===== -->
+      <section class="hero" id="home">
+        <div class="hero__left">
+          <h1 class="hero__title">
+            <span data-i18n="hero.name">Juliia Brychtova</span>
+            <span class="hero__subtitle" data-i18n="hero.subtitle"
+              >English Teacher</span
+            >
+          </h1>
+          <p class="hero__text" data-i18n="hero.text">
+            Learn English with confidence, from your very first words to
+            comfortable everyday conversation. With 4 years of teaching
+            experience, I build lessons around your goals, your level and your
+            pace, so you can actually speak, not just memorise rules.
+          </p>
+          <a href="#contact" class="btn btn--dark">
+            <span data-i18n="hero.cta">Book a Lesson</span>
+            <img src="images/arrow-down.svg" alt="" width="24" height="24" />
+          </a>
+        </div>
+        <div class="hero__right">
+          <img
+            src="images/portrait.png"
+            alt="Juliia Brychtova, English teacher"
+            data-i18n-alt="hero.alt"
+            class="hero__portrait"
+          />
+        </div>
+      </section>
+
+      <!-- ===== OFFER: LEVELS ===== -->
+      <section class="levels" id="offer">
+        <div class="container">
+          <h2 class="section-title levels__title" data-i18n="levels.title">
+            Start at your level
+          </h2>
+          <p class="levels__text" data-i18n="levels.text">
+            My lessons are built around real-life English, not just grammar
+            rules. We combine clear explanations with plenty of speaking
+            practice, so you can use what you learn from the very first lesson.
+          </p>
+
+          <div class="levels__row">
+            <div class="levels__blocks">
+              <div class="level">
+                <div class="level__circle">A0-A1</div>
+                <p class="level__name" data-i18n="levels.beginner">Beginner</p>
+              </div>
+              <div class="level level--2">
+                <div class="level__circle">A2-B1</div>
+                <p class="level__name" data-i18n="levels.intermediate">
+                  Intermediate
+                </p>
+              </div>
+              <div class="level level--3">
+                <div class="level__circle">B1-B2</div>
+                <p class="level__name" data-i18n="levels.upper">
+                  Upper-Intermediate
+                </p>
+              </div>
+            </div>
+
+            <div class="message" aria-hidden="true">
+              <p
+                class="message__meta message__meta--top"
+                data-i18n="message.author"
+              >
+                Student
+              </p>
+              <div class="message__bubble-wrap">
+                <div class="message__bubble" data-i18n="message.text">
+                  I can actually say this in English now
+                </div>
+                <img
+                  class="message__reaction"
+                  src="images/reaction.svg"
+                  alt=""
+                  width="33"
+                  height="38"
+                />
+              </div>
+              <img
+                class="message__tail"
+                src="images/message-tail.svg"
+                alt=""
+                width="24"
+                height="14"
+              />
+              <p class="message__meta" data-i18n="message.read">
+                Read&nbsp;9:39
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== FACTS LINE ===== -->
+      <!-- Moving strip: script.js copies the group once so the loop is seamless -->
+      <div class="facts">
+        <div class="facts__track">
+          <div class="facts__group">
+            <span data-i18n="facts.online">Online</span>
+            <span data-i18n="facts.materials">Materials Included</span>
+            <span data-i18n="facts.levels">A0-B2 Levels</span>
+            <span data-i18n="facts.age">Teens &amp; Adults</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== ROAD MAP ===== -->
+      <section class="roadmap">
+        <div class="container">
+          <h2 class="section-title" data-i18n="roadmap.title">How we begin</h2>
+
+          <div class="steps">
+            <div class="step">
+              <div class="step__head">
+                <span class="step__num">1</span>
+                <h3 class="step__title" data-i18n="step1.title">
+                  Book a lesson
+                </h3>
+              </div>
+              <p class="step__text" data-i18n="step1.text">
+                Message me on WhatsApp or give me a call. We'll find a time that
+                suits you, and you can ask me anything before we start.
+              </p>
+            </div>
+
+            <img
+              class="steps__arrow"
+              src="images/arrow-1.svg"
+              alt=""
+              width="149"
+              height="43"
+            />
+
+            <div class="step">
+              <div class="step__head">
+                <span class="step__num">2</span>
+                <h3 class="step__title" data-i18n="step2.title">Meet online</h3>
+              </div>
+              <p class="step__text" data-i18n="step2.text">
+                On our first video call we get to know each other and check your
+                level. Then I'll build an action plan around your goals.
+              </p>
+            </div>
+
+            <img
+              class="steps__arrow"
+              src="images/arrow-2.svg"
+              alt=""
+              width="155"
+              height="48"
+            />
+
+            <div class="step">
+              <div class="step__head">
+                <span class="step__num">3</span>
+                <h3 class="step__title" data-i18n="step3.title">
+                  Learn week by week
+                </h3>
+              </div>
+              <p class="step__text" data-i18n="step3.text">
+                We meet once or twice a week and work step by step, with
+                materials I prepare, plenty of speaking practice and feedback.
+              </p>
+            </div>
+          </div>
+
+          <div class="roadmap__cta">
+            <a href="#contact" class="btn btn--wine">
+              <span data-i18n="roadmap.cta">Contact Me</span>
+              <img
+                src="images/message-dialog.svg"
+                alt=""
+                width="24"
+                height="24"
+              />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== ABOUT ME ===== -->
+      <section class="about" id="about">
+        <div class="container">
+          <h2 class="section-title" data-i18n="about.title">
+            Nice to meet you
+          </h2>
+
+          <div class="about__photos">
+            <img
+              src="images/about-study.jpg"
+              alt="Desk with a laptop, notes and books"
+              data-i18n-alt="about.alt.study"
+              width="200"
+              height="200"
+            />
+            <img
+              src="images/about-film.jpg"
+              alt="Favourite film: The Devil Wears Prada"
+              data-i18n-alt="about.alt.film"
+              width="200"
+              height="200"
+            />
+            <img
+              src="images/about-cat.jpg"
+              alt="Lusya, a British Shorthair cat"
+              data-i18n-alt="about.alt.cat"
+              width="200"
+              height="200"
+            />
+            <img
+              src="images/about-mallorca.jpg"
+              alt="Coast of Mallorca"
+              data-i18n-alt="about.alt.mallorca"
+              width="207"
+              height="200"
+            />
+            <img
+              src="images/about-prague.jpg"
+              alt="Charles Bridge in Prague"
+              data-i18n-alt="about.alt.prague"
+              width="200"
+              height="200"
+            />
+          </div>
+
+          <div class="about__text">
+            <p data-i18n="about.p1">
+              When I'm not teaching, I'm usually planning my next trip.
+              Travelling is my favourite thing, and Mallorca is my favourite
+              place in the world. I'm originally from Ukraine and now live in
+              Czechia, together with Lusya, my British Shorthair cat. And if you
+              ever want to talk about films, mine is The Devil Wears Prada.
+            </p>
+            <p data-i18n="about.p2">
+              I'm an English teacher with 4 years of experience and a Master's
+              degree in English Philology. I teach online, so wherever you are,
+              the classroom is too. I believe a language is learned when study,
+              practice and real conversation come together, and I'm still
+              learning myself.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CONTACT ===== -->
+      <section class="contact" id="contact">
+        <div class="container">
+          <h2 class="section-title contact__title" data-i18n="contact.title">
+            Contact Me
+          </h2>
+
+          <div class="contacts">
+            <a class="contact-item" href="tel:+420732387715">
+              <span class="contact-item__icon"
+                ><img src="images/icon-call.svg" alt="" width="50" height="50"
+              /></span>
+              <span class="contact-item__text">+420 732 387 715</span>
+            </a>
+
+            <a class="contact-item" href="mailto:iulia96pustovit@gmail.com">
+              <span class="contact-item__icon"
+                ><img src="images/icon-mail.svg" alt="" width="50" height="50"
+              /></span>
+              <span class="contact-item__text">iulia96pustovit@gmail.com</span>
+            </a>
+
+            <a
+              class="contact-item"
+              href="https://www.google.com/maps/search/?api=1&amp;query=Beroun%2C%20Czech%20Republic"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="contact-item__icon"
+                ><img
+                  src="images/icon-location.svg"
+                  alt=""
+                  width="50"
+                  height="50"
+              /></span>
+              <span class="contact-item__text" data-i18n="contact.location"
+                >Beroun, Czech Republic</span
+              >
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://unpkg.com/lenis@1/dist/lenis.min.js"></script>
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
