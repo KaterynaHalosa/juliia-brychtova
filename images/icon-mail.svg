@@ -1,0 +1,7 @@
+<svg width="50" height="50" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="flap">
+<rect width="512" height="512" fill="white"/>
+<path d="M40 100L205 255Q256 300 307 255L472 100" stroke="black" stroke-width="36" stroke-linecap="square" stroke-linejoin="round" fill="none"/>
+</mask>
+<rect x="25" y="76" width="462" height="358" rx="82" fill="white" mask="url(#flap)"/>
+</svg>
